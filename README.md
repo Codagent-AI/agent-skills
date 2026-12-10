@@ -3,6 +3,16 @@
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![CodeRabbit](https://img.shields.io/coderabbit/prs/github/Codagent-AI/agent-skills)](https://coderabbit.ai)
 
+> [!IMPORTANT]
+> **Agent Skills is no longer under active development.** Its work goes on in [Agent Workflows](https://github.com/Codagent-AI/agent-workflows). The skills for defining a change are now its `define-openspec-change` plugin, and its Codagent pack builds the change on [Archon](https://github.com/coleam00/Archon). [Read why it moved](https://codagent.dev/agent-runner), or start with the [Quickstart](https://codagent.dev/docs/agent-workflows/quickstart).
+>
+> If you installed this repository's `codagent` plugin, remove it. Agent Workflows' setup plugin has the same name, so give the marketplace:
+>
+> ```bash
+> claude plugin uninstall codagent@codagent
+> codex plugin remove codagent@codagent
+> ```
+
 **Make your coding agent plan, review, and ship like a careful engineer, not a fast typist.**
 
 Left alone, AI coding agents jump straight into code: requirements stay in their head, design decisions go unexamined, and you find the gaps at review time. Codagent Agent Skills gives Claude Code, Codex, and Cursor a structured development workflow so that:
