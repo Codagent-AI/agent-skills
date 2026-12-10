@@ -6,7 +6,7 @@
 > [!IMPORTANT]
 > **Agent Skills is no longer under active development.** Its work goes on in [Agent Workflows](https://github.com/Codagent-AI/agent-workflows). The skills for defining a change are now its `define-openspec-change` plugin, and its Codagent pack builds the change on [Archon](https://github.com/coleam00/Archon). [Read why it moved](https://codagent.dev/agent-runner), or start with the [Quickstart](https://codagent.dev/docs/agent-workflows/quickstart).
 >
-> If you installed this repository's `codagent` plugin, remove it. Agent Workflows' setup plugin has the same name, so give the marketplace:
+> When you move to Agent Workflows, remove this repository's `codagent` plugin first. Agent Workflows' setup plugin has the same name, so give the marketplace:
 >
 > ```bash
 > claude plugin uninstall codagent@codagent
